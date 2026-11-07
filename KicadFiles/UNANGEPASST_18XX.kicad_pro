@@ -86,27 +86,27 @@
           ""
         ],
         [
-          "courtyards_overlap|325037500|18005000|4a0c6f08-7d5a-41e1-9370-c347c85cb474|c8be0dbd-0a73-4dba-af8b-dc2ecb4b313b",
+          "courtyards_overlap|326228125|18005000|4a0c6f08-7d5a-41e1-9370-c347c85cb474|c8be0dbd-0a73-4dba-af8b-dc2ecb4b313b",
           ""
         ],
         [
-          "courtyards_overlap|334562500|18005000|c8be0dbd-0a73-4dba-af8b-dc2ecb4b313b|e764a90b-c9c4-4c60-81df-83f136ea7daa",
+          "courtyards_overlap|335753125|18005000|c8be0dbd-0a73-4dba-af8b-dc2ecb4b313b|e764a90b-c9c4-4c60-81df-83f136ea7daa",
           ""
         ],
         [
-          "courtyards_overlap|363137500|18005000|aa983259-c2db-495a-938e-94d220968103|d65aea55-9e49-4690-ae55-7c8e9ca8660a",
+          "courtyards_overlap|364328125|18005000|aa983259-c2db-495a-938e-94d220968103|d65aea55-9e49-4690-ae55-7c8e9ca8660a",
           ""
         ],
         [
-          "courtyards_overlap|372662500|18005000|cbc52fae-ecb1-4fd6-ad74-2379d2dbdf34|d65aea55-9e49-4690-ae55-7c8e9ca8660a",
+          "courtyards_overlap|373853125|18005000|cbc52fae-ecb1-4fd6-ad74-2379d2dbdf34|d65aea55-9e49-4690-ae55-7c8e9ca8660a",
           ""
         ],
         [
-          "solder_mask_bridge|341785625|18967500|1e9b74a6-d447-4b7b-9bd4-81dc1eff8e61|8e804657-7b98-40d0-87e9-aba3c7c5c20a",
+          "solder_mask_bridge|342976250|18967500|1e9b74a6-d447-4b7b-9bd4-81dc1eff8e61|8e804657-7b98-40d0-87e9-aba3c7c5c20a",
           ""
         ],
         [
-          "solder_mask_bridge|379885625|18967500|ef2b68fd-2f45-4da0-b223-44924ef009a4|2d42266d-a7e3-4b1c-9bab-866413b7672a",
+          "solder_mask_bridge|381076250|18967500|ef2b68fd-2f45-4da0-b223-44924ef009a4|2d42266d-a7e3-4b1c-9bab-866413b7672a",
           ""
         ]
       ],
@@ -662,7 +662,7 @@
       "include_excluded_from_bom": true,
       "name": "Default Editing",
       "sort_asc": true,
-      "sort_field": "참조"
+      "sort_field": "\ucc38\uc870"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
