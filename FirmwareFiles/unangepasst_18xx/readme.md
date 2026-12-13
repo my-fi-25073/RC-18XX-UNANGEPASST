@@ -1,27 +1,16 @@
-# UNANGEPASST-18XX
+# RC-18XX-UNANGEPASST firmware
 
-![UNANGEPASST-18XX](imgur.com image replace me!)
+[VIA · UNANGEPASST-18XX](via.json)
 
-*A short description of the keyboard/project*
+The [unangepasst keymap](keymaps/unangepasst/keymap.c) adds five transparent layers to the [default layout](keymaps/default/keymap.c).
 
-* Keyboard Maintainer: UNANGEPASST
-* Hardware Supported: UNANGEPASST-18XX PCB
-* Hardware Availability: *Links to where you can find this hardware*
+In **Lighting → LED Indicator Options**, each indicator can follow a lock key or a layer (0–3).
 
-Make example for this keyboard (after setting up your build environment):
+## QMK
 
-    make unangepasst_18xx:default
+`qmk_firmware/keyboards/unangepasst_18xx/`
 
-Flashing example for this keyboard:
-
-    make unangepasst_18xx:default:flash
-
-See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_tools) and the [make instructions](https://docs.qmk.fm/#/getting_started_make_guide) for more information. Brand new to QMK? Start with our [Complete Newbs Guide](https://docs.qmk.fm/#/newbs).
-
-## Bootloader
-
-Enter the bootloader in 3 ways:
-
-* **Bootmagic reset**: Hold down the key at (0,0) in the matrix (usually the top left key or Escape) and plug in the keyboard
-* **Physical reset button**: Briefly press the button on the back of the PCB - some may have pads you must short instead
-* **Keycode in layout**: Press the key mapped to `QK_BOOT` if it is available
+```sh
+qmk compile -kb unangepasst_18xx -km default
+qmk compile -kb unangepasst_18xx -km unangepasst
+```
